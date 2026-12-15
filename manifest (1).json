@@ -1,0 +1,15 @@
+{
+  "name": "Unscramble It",
+  "short_name": "Unscramble It",
+  "description": "Unscramble the jumbled letters! Team Butterflies vs Team Flowers, plus Classic, Blitz and Zen modes.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#6c2bd9",
+  "theme_color": "#6c2bd9",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
